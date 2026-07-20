@@ -2,7 +2,7 @@
 
 A free, interactive web app for learning the Thai script — all 44 consonants, 28 vowels, tone rules, syllable reading, and 62 starter words.
 
-**Live site:** https://YOUR-USERNAME.github.io/learn-thai/
+**Live site:** https://vediyer.github.io/learn-thai/
 
 No accounts, no ads, no tracking, no backend. It's a single HTML file that runs entirely in your browser and works offline.
 
